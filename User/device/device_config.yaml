@@ -1,0 +1,39 @@
+bmi088:
+  bsp_config:
+    BSP_GPIO_ACCL_CS: BSP_GPIO_ACCL_CS
+    BSP_GPIO_ACCL_INT: BSP_GPIO_ACCL_INT
+    BSP_GPIO_GYRO_CS: BSP_GPIO_GYRO_CS
+    BSP_GPIO_GYRO_INT: BSP_GPIO_GYRO_INT
+    BSP_SPI_BMI088: BSP_SPI_BMI088
+  enabled: true
+dr16:
+  bsp_config:
+    BSP_UART_DR16: BSP_UART_DR16
+  enabled: true
+led:
+  bsp_config: {}
+  enabled: true
+motor:
+  bsp_config: {}
+  enabled: true
+motor_dm:
+  bsp_config: {}
+  enabled: true
+motor_lk:
+  bsp_config: {}
+  enabled: true
+motor_lz:
+  bsp_config: {}
+  enabled: true
+motor_rm:
+  bsp_config: {}
+  enabled: true
+motor_vesc:
+  bsp_config: {}
+  enabled: true
+rc_can:
+  bsp_config: {}
+  enabled: true
+servo:
+  bsp_config: {}
+  enabled: true
